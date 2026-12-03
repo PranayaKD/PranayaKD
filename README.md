@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey 👨‍💻 I'm Pranaya Kumar Dash
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=700&size=28&duration=1&pause=100000&color=F8FAFC&center=true&vCenter=true&width=720&height=50&lines=Hey+%E2%80%94+I'm+Pranaya+Kumar+Dash" alt="Hey I'm Pranaya Kumar Dash" />
 
 <img src="assets/developer-workspace.gif" width="100%" alt="Pranaya Kumar Dash - Developer Workspace" />
 
@@ -23,7 +23,7 @@
 
 ---
 
-### ✦ 01 // ABOUT ME
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=700&size=20&duration=1&pause=100000&color=D9541E&vCenter=true&width=420&height=36&lines=01+%2F%2F+ABOUT+ME" alt="01 // ABOUT ME" />
 
 I am a **Python Full-Stack & Backend Engineer** who architects resilient, high-throughput web systems, production-grade REST APIs, and database-intensive applications. My focus centers on clean architecture, eliminating concurrency issues, database query optimization (indexing & N+1 elimination), and shipping reliable products.
 
@@ -35,7 +35,7 @@ I am a **Python Full-Stack & Backend Engineer** who architects resilient, high-t
 
 ---
 
-### ✦ 02 // TECH STACK & SYSTEM ARCHITECTURE
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=700&size=20&duration=1&pause=100000&color=D9541E&vCenter=true&width=520&height=36&lines=02+%2F%2F+TECH+STACK+%26+ARCHITECTURE" alt="02 // TECH STACK & ARCHITECTURE" />
 
 <div align="center">
 
@@ -51,7 +51,7 @@ I am a **Python Full-Stack & Backend Engineer** who architects resilient, high-t
 
 ---
 
-### ✦ 03 // FEATURED PRODUCTION PLATFORMS
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=700&size=20&duration=1&pause=100000&color=D9541E&vCenter=true&width=520&height=36&lines=03+%2F%2F+FEATURED+PLATFORMS" alt="03 // FEATURED PLATFORMS" />
 
 <table>
   <tr>
@@ -119,7 +119,7 @@ I am a **Python Full-Stack & Backend Engineer** who architects resilient, high-t
 
 ---
 
-### ✦ 04 // REAL-TIME METRICS & ACTIVITY
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=700&size=20&duration=1&pause=100000&color=D9541E&vCenter=true&width=520&height=36&lines=04+%2F%2F+METRICS+%26+ACTIVITY" alt="04 // METRICS & ACTIVITY" />
 
 <div align="center">
 
@@ -146,7 +146,7 @@ I am a **Python Full-Stack & Backend Engineer** who architects resilient, high-t
 
 ---
 
-### ✦ 05 // CREDENTIALS & INDUSTRY ACCREDITATIONS
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=700&size=20&duration=1&pause=100000&color=D9541E&vCenter=true&width=520&height=36&lines=05+%2F%2F+CREDENTIALS" alt="05 // CREDENTIALS" />
 
 - 💼 **Machine Learning Intern** — Prodigy Infotech *(Text classification with 89% accuracy)*
 - 🏅 **AWS Certified Cloud Practitioner** — AWS Academy
@@ -157,7 +157,7 @@ I am a **Python Full-Stack & Backend Engineer** who architects resilient, high-t
 
 <div align="center">
 
-### ✦ 06 // CONNECT & COLLABORATE
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=700&size=20&duration=1&pause=100000&color=D9541E&center=true&vCenter=true&width=480&height=36&lines=06+%2F%2F+CONNECT+%26+COLLABORATE" alt="06 // CONNECT & COLLABORATE" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pranayakd28)
 [![Email](https://img.shields.io/badge/Email-dashpranaya28%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dashpranaya28@gmail.com)

@@ -27,6 +27,7 @@
 I am a **Python Full-Stack & Backend Engineer** who architects resilient, high-throughput web systems, production-grade REST APIs, and database-intensive applications. My focus centers on clean architecture, eliminating concurrency issues, database query optimization (indexing & N+1 elimination), and shipping reliable products.
 
 - 🚗 **Flagship Project**: **[Rentora](https://github.com/PranayaKD/Rentora)** — Production automotive rental platform with 275 passing unit tests, atomic double-booking prevention, dynamic pricing, and FASTag reconciliation.
+- 🔗 **Link & Analytics Engine**: **[Trimrr](https://github.com/PranayaKD/trimrr)** — Full-stack URL shortener, tracked QR codes, link-in-bio pages, UTM builder, and CSV/JSON analytics exports on Neon PostgreSQL.
 - 🛒 **Core Commerce**: **[ShopperMart](https://github.com/PranayaKD/ShopperMart)** — Full-featured e-commerce system with UUID-backed entity security, guest-to-user cart migration, and Razorpay integration.
 - ⚡ **Backend Mastery**: Python, Django, Django REST Framework (DRF), FastAPI, PostgreSQL, MySQL.
 - 💬 **Ask me about**: Concurrency & transactions, ORM optimization, REST API design, authentication state machines, and payment webhooks.
@@ -100,9 +101,9 @@ I am a **Python Full-Stack & Backend Engineer** who architects resilient, high-t
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=PranayaKD&show_icons=true&theme=tokyonight&hide_border=true&title_color=D9541E&icon_color=D9541E&text_bold=true" height="165" alt="Pranaya's GitHub Stats"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=PranayaKD&show_icons=true&theme=tokyonight&hide_border=true&title_color=D9541E&icon_color=D9541E&text_bold=true" height="165" alt="Pranaya's GitHub Stats"/>
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PranayaKD&layout=compact&theme=tokyonight&hide_border=true&title_color=D9541E&hide=jupyter%20notebook,html" height="165" alt="Top Languages"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=PranayaKD&layout=compact&theme=tokyonight&hide_border=true&title_color=D9541E&hide=jupyter%20notebook,html,css" height="165" alt="Top Languages"/>
 
 <br/><br/>
 

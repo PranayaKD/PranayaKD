@@ -17,6 +17,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pranayakd28-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pranayakd28)
 [![GitHub](https://img.shields.io/badge/GitHub-PranayaKD-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PranayaKD)
 [![Email](https://img.shields.io/badge/Email-dashpranaya28%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dashpranaya28@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=PranayaKD&color=D9541E&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/PranayaKD)
 
 </div>
 
@@ -93,6 +94,27 @@ I am a **Python Full-Stack & Backend Engineer** who architects resilient, high-t
       <p><b>Tech:</b> <code>Python</code> <code>Django</code> <code>DRF</code> <code>PostgreSQL</code> <code>Razorpay</code> <code>Bootstrap</code></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🔗 <a href="https://github.com/PranayaKD/trimrr">Trimrr</a></h3>
+      <p align="center"><b>URL Shortener, Tracked QR &amp; Real-Time Analytics Platform</b></p>
+      <div align="center">
+        <a href="https://trimrr-3e02.onrender.com/">
+          <img src="https://img.shields.io/badge/Live_App-trimrr--3e02.onrender.com-4F46E5?style=flat-square&logo=render&logoColor=white"/>
+        </a>
+        <a href="https://github.com/PranayaKD/trimrr">
+          <img src="https://img.shields.io/badge/Database-Neon_PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white"/>
+        </a>
+      </div>
+      <br/>
+      <ul>
+        <li><b>Unlimited Guest Links &amp; Tracked QR</b>: Instant link shortening, PNG QR generation, and real-time <code>/q/&lt;code&gt;/</code> scan tracking.</li>
+        <li><b>Analytics, UTM &amp; Link-in-Bio</b>: GeoIP/device/referrer breakdown, CSV &amp; JSON exports, <code>/p/&lt;slug&gt;/</code> bio pages, and interactive UTM builder.</li>
+        <li><b>Security &amp; Health</b>: SSRF URL validation, SHA-256 <code>X-API-Key</code> auth, and automated <code>4xx/5xx</code> destination health checks.</li>
+      </ul>
+      <p><b>Tech:</b> <code>Python</code> <code>Django 6</code> <code>DRF</code> <code>Neon PostgreSQL</code> <code>Redis</code> <code>Tailwind CSS</code> <code>Alpine.js</code></p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -109,6 +131,16 @@ I am a **Python Full-Stack & Backend Engineer** who architects resilient, high-t
 
 <!-- Streak Stats -->
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=PranayaKD&theme=tokyonight&hide_border=true&ring=D9541E&fire=D9541E&currStreakLabel=D9541E" width="85%" alt="GitHub Streak Stats"/>
+
+<br/><br/>
+
+<!-- 30-Day Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PranayaKD&theme=tokyo-night&hide_border=true&color=D9541E&line=D9541E&point=F8FAFC" width="95%" alt="Pranaya's GitHub Activity Graph"/>
+
+<br/><br/>
+
+<!-- Contribution Snake Animation -->
+<img src="https://raw.githubusercontent.com/PranayaKD/PranayaKD/output/github-contribution-grid-snake-dark.svg" width="95%" alt="Contribution Snake Animation"/>
 
 </div>
 
@@ -129,6 +161,7 @@ I am a **Python Full-Stack & Backend Engineer** who architects resilient, high-t
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pranayakd28)
 [![Email](https://img.shields.io/badge/Email-dashpranaya28%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dashpranaya28@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=PranayaKD&color=D9541E&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/PranayaKD)
 [![Portfolio](https://img.shields.io/badge/Personal_Portfolio-pranayakd.in-1D9E75?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pranayakd.in/)
 
 <br/>

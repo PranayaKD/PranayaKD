@@ -134,11 +134,6 @@ I am a **Python Full-Stack & Backend Engineer** who architects resilient, high-t
 
 <br/><br/>
 
-<!-- 30-Day Activity Graph -->
-<img src="https://ghchart.rshah.org/D9541E/PranayaKD" width="95%" alt="Pranaya's GitHub Activity Graph"/>
-
-<br/><br/>
-
 <!-- Contribution Snake Animation -->
 <img src="https://raw.githubusercontent.com/PranayaKD/PranayaKD/output/github-contribution-grid-snake-dark.svg" width="95%" alt="Contribution Snake Animation"/>
 

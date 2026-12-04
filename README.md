@@ -135,7 +135,7 @@ I am a **Python Full-Stack & Backend Engineer** who architects resilient, high-t
 <br/><br/>
 
 <!-- 30-Day Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PranayaKD&theme=tokyo-night&hide_border=true&color=D9541E&line=D9541E&point=F8FAFC" width="95%" alt="Pranaya's GitHub Activity Graph"/>
+<img src="https://ghchart.rshah.org/D9541E/PranayaKD" width="95%" alt="Pranaya's GitHub Activity Graph"/>
 
 <br/><br/>
 

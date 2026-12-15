@@ -7,14 +7,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/developer-workspace.gif" width="100%" alt="Developer Workspace">
-</p>
-
-<p align="center">
-  <img src="assets/developer-workspace.gif" width="100%" alt="Developer Workspace">
-</p>
-
-<p align="center">
   <img src="assets/about.svg" width="100%" alt="Building scalable backends with Python, Django, DRF, and PostgreSQL. Open source: trimrr, Rentora, ShopperMart. Focused on REST APIs, Redis caching, and race-safe transactions. MCA graduate and Python/Django backend developer building production-ready web apps and REST APIs. I focus on PostgreSQL schema design, ORM query optimization, Redis caching, JWT authentication, and payment integrations (Razorpay &amp; Stripe), backed by automated Django unit tests. Right now: building backend systems with Django, DRF, PostgreSQL, and Redis.">
 </p>
 

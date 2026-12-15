@@ -1,0 +1,27 @@
+{
+  "username": "PranayaKD",
+  "name": "Pranaya Kumar Dash",
+  "accent": "#d7ff3c",
+  "roles": ["Python Backend Developer", "Django & DRF", "PostgreSQL & Redis"],
+  "chips": ["@PranayaKD", "Bengaluru, India"],
+  "headlines": [
+    "Building scalable backends with Python, Django, DRF, and PostgreSQL.",
+    "Open source: trimrr, Rentora, ShopperMart.",
+    "Focused on REST APIs, Redis caching, and race-safe transactions."
+  ],
+  "about": "MCA graduate and Python/Django backend developer building production-ready web apps and REST APIs. I focus on PostgreSQL schema design, ORM query optimization, Redis caching, JWT authentication, and payment integrations (Razorpay & Stripe), backed by automated Django unit tests.",
+  "now": "building backend systems with Django, DRF, PostgreSQL, and Redis.",
+  "links": [
+    {"kind": "website", "label": "Portfolio", "handle": "pranayakd.in", "url": "https://www.pranayakd.in"},
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/pranayakd28", "url": "https://www.linkedin.com/in/pranayakd28/"},
+    {"kind": "github", "label": "Resume", "handle": "PranayaKD/Resume", "url": "https://pranayakd.github.io/Resume/"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "trimrr", "description": "URL shortener & analytics SaaS with Redis caching, Celery, and Razorpay.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "Rentora", "description": "Vehicle booking backend with select_for_update() locking, Razorpay, and Stripe.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "ShopperMart", "description": "Modular e-commerce REST API with SimpleJWT, rate limiting, and UUID models.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "clinq-ai", "description": "AI-powered clinical & backend assistant built with Python.", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["py", "django", "fastapi", "postgres", "mysql", "redis", "postman", "git", "github", "sentry", "aws", "docker"]
+}

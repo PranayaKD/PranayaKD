@@ -62,6 +62,8 @@ def fetch(login, token):
     for r in repos:
         for e in r["languages"]["edges"]:
             n = e["node"]["name"]
+            if n in ("Jupyter Notebook", "HTML"):
+                continue
             size, color = langs.get(n, (0, e["node"]["color"] or "#8b949e"))
             langs[n] = (size + e["size"], color)
     days = [d for w in weeks for d in w["contributionDays"]]
